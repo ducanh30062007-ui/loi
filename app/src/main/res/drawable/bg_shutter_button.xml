@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Trạng thái khi đang nhấn giữ nút chụp -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="@android:color/transparent" />
+                    <stroke
+                        android:width="4dp"
+                        android:color="@color/camera_white" />
+                </shape>
+            </item>
+            <item
+                android:bottom="8dp"
+                android:left="8dp"
+                android:right="8dp"
+                android:top="8dp">
+                <shape android:shape="oval">
+                    <solid android:color="#FFBDBDBD" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Trạng thái bình thường -->
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <solid android:color="@android:color/transparent" />
+                    <stroke
+                        android:width="4dp"
+                        android:color="@color/camera_white" />
+                </shape>
+            </item>
+            <item
+                android:bottom="7dp"
+                android:left="7dp"
+                android:right="7dp"
+                android:top="7dp">
+                <shape android:shape="oval">
+                    <solid android:color="@color/camera_white" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

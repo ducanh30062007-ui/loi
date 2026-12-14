@@ -1,0 +1,6 @@
+{
+  "name": "Máy Ảnh Mini",
+  "description": "Ứng dụng chụp ảnh đơn giản bằng Java, XML và CameraX cho điện thoại Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

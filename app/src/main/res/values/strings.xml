@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Máy Ảnh Mini</string>
+
+    <!-- Nhãn trạng thái & nút điều khiển -->
+    <string name="flash_off">Flash: Tắt</string>
+    <string name="flash_on">Flash: Bật</string>
+    <string name="flash_unavailable">Không có Flash</string>
+    <string name="camera_back">Camera sau</string>
+    <string name="camera_front">Camera trước</string>
+
+    <!-- Mô tả cho trình đọc màn hình (Accessibility) -->
+    <string name="cd_toggle_flash">Bật hoặc tắt đèn Flash</string>
+    <string name="cd_switch_camera">Chuyển đổi camera trước và sau</string>
+    <string name="cd_capture_photo">Chụp ảnh</string>
+    <string name="cd_view_last_photo">Xem ảnh vừa chụp</string>
+    <string name="cd_captured_photo_preview">Ảnh vừa chụp</string>
+    <string name="cd_close_preview">Đóng màn hình xem ảnh</string>
+
+    <!-- Thông báo Toast -->
+    <string name="msg_photo_saved">Đã chụp và lưu ảnh vào Thư viện thành công!</string>
+    <string name="msg_photo_error">Không thể chụp ảnh: %1$s</string>
+    <string name="msg_camera_init_error">Không thể khởi động camera: %1$s</string>
+    <string name="msg_no_photo_yet">Chưa có ảnh nào vừa chụp. Hãy nhấn nút chụp trước!</string>
+    <string name="msg_flash_not_supported">Camera hiện tại không hỗ trợ đèn Flash</string>
+    <string name="msg_switch_camera_unavailable">Thiết bị không có camera để chuyển đổi</string>
+    <string name="msg_open_gallery_error">Không tìm thấy ứng dụng Thư viện để mở ảnh</string>
+
+    <!-- Màn hình xin quyền Camera -->
+    <string name="permission_title">Cần quyền truy cập Camera</string>
+    <string name="permission_message">Ứng dụng Máy Ảnh Mini cần quyền sử dụng Camera để hiển thị hình ảnh trực tiếp và chụp ảnh lưu vào điện thoại.</string>
+    <string name="btn_grant_permission">Cấp quyền Camera</string>
+    <string name="btn_open_settings">Mở Cài đặt ứng dụng</string>
+
+    <!-- Màn hình xem lại ảnh vừa chụp -->
+    <string name="preview_title">Ảnh vừa chụp</string>
+    <string name="btn_close">Đóng</string>
+    <string name="btn_open_in_gallery">Mở trong Thư viện</string>
+</resources>
